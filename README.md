@@ -38,8 +38,7 @@ A full-stack, browser-based 2D survival game built with:
 
 4. **Play**
    Open your browser and navigate to:
-   http://localhost:3000
-
+   https://particles-taught-cpu-simply.trycloudflare.com
 ## Features Showcased
 - **Clean Architecture**: Separation of client and server code, ES modules for Phaser scenes.
 - **Real-time Leaderboard**: Uses RethinkDB Changefeeds broadcasted via Socket.io. If another player beats a high score, your leaderboard updates instantly without a page refresh.
